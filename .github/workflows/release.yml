@@ -1,0 +1,39 @@
+# Manual only. Nothing is published unless someone runs this with dry-run off.
+# See README › Publishing before the first real release.
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      registry:
+        description: Target registry
+        type: choice
+        options: [npm, github]
+        default: npm
+      dry-run:
+        description: Pack and validate without publishing
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  packages: write
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+          registry-url: ${{ inputs.registry == 'github' && 'https://npm.pkg.github.com' || 'https://registry.npmjs.org' }}
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build && pnpm test
+      - name: Publish
+        run: pnpm -r publish --no-git-checks ${{ inputs.dry-run && '--dry-run' || '' }}
+        env:
+          NODE_AUTH_TOKEN: ${{ inputs.registry == 'github' && secrets.GITHUB_TOKEN || secrets.NPM_TOKEN }}

@@ -1,0 +1,18 @@
+{
+  "duration": {
+    "$type": "duration",
+    "instant": { "$value": { "value": 75, "unit": "ms" } },
+    "fast": { "$value": { "value": 150, "unit": "ms" } },
+    "base": { "$value": { "value": 200, "unit": "ms" } },
+    "slow": { "$value": { "value": 300, "unit": "ms" } },
+    "celebration": {
+      "$value": { "value": 600, "unit": "ms" },
+      "$description": "Rewards: XP gain, level up. Skip when reduced motion is on."
+    }
+  },
+  "easing": {
+    "$type": "cubicBezier",
+    "standard": { "$value": [0.2, 0, 0, 1] },
+    "emphasized": { "$value": [0.3, 0, 0, 1] }
+  }
+}

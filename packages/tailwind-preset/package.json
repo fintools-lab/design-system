@@ -1,0 +1,42 @@
+{
+  "name": "@fintools/tailwind-preset",
+  "version": "0.1.0",
+  "description": "Tailwind CSS 3 preset for the fintools design system. Maps every token to its CSS variable from @fintools/tokens.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fintools-lab/design-system.git",
+    "directory": "packages/tailwind-preset"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^3.4.0"
+  },
+  "dependencies": {
+    "@fintools/tokens": "workspace:^"
+  },
+  "devDependencies": {
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19",
+    "vitest": "^5.1.2"
+  }
+}

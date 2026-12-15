@@ -1,0 +1,5 @@
+dist
+generated
+storybook-static
+pnpm-lock.yaml
+coverage
