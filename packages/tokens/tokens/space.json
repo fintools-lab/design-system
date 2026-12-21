@@ -1,0 +1,48 @@
+{
+  "space": {
+    "$type": "dimension",
+    "$description": "4pt spacing scale. Keys follow Tailwind's numeric scale (1 = 4px).",
+    "0": { "$value": { "value": 0, "unit": "px" } },
+    "0.5": { "$value": { "value": 2, "unit": "px" } },
+    "1": { "$value": { "value": 4, "unit": "px" } },
+    "1.5": { "$value": { "value": 6, "unit": "px" } },
+    "2": { "$value": { "value": 8, "unit": "px" } },
+    "3": { "$value": { "value": 12, "unit": "px" } },
+    "4": { "$value": { "value": 16, "unit": "px" } },
+    "5": { "$value": { "value": 20, "unit": "px" } },
+    "6": { "$value": { "value": 24, "unit": "px" } },
+    "8": { "$value": { "value": 32, "unit": "px" } },
+    "10": { "$value": { "value": 40, "unit": "px" } },
+    "12": { "$value": { "value": 48, "unit": "px" } },
+    "16": { "$value": { "value": 64, "unit": "px" } }
+  },
+  "layout": {
+    "$type": "dimension",
+    "$description": "Semantic layout spacing (bento layout on web).",
+    "gutter": { "$value": "{space.6}", "$description": "Gap between bento cards" },
+    "card": { "$value": "{space.6}", "$description": "Card interior padding" },
+    "stack": { "$value": "{space.6}", "$description": "Vertical rhythm between stacked blocks" },
+    "inline": { "$value": "{space.4}", "$description": "Horizontal rhythm between inline items" },
+    "container-pad": { "$value": "{space.8}", "$description": "Page container side padding" },
+    "sidebar": {
+      "$value": { "value": 260, "unit": "px" },
+      "$description": "Expanded nav rail (web)"
+    },
+    "sidebar-collapsed": {
+      "$value": { "value": 80, "unit": "px" },
+      "$description": "Collapsed nav rail (web)"
+    },
+    "native": {
+      "$description": "Mobile reads tighter than desktop: smaller card padding and gutter.",
+      "card": { "$value": "{space.5}" },
+      "gutter": { "$value": "{space.4}" }
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "touch-target": {
+      "$value": { "value": 44, "unit": "px" },
+      "$description": "Minimum touch target (WCAG 2.5.5 / Apple HIG)."
+    }
+  }
+}

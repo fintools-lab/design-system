@@ -1,0 +1,221 @@
+{
+  "$description": "Semantic colors, dark 'deep space' theme. Same keys as the light file.",
+  "color": {
+    "semantic": {
+      "$type": "color",
+      "background": {
+        "$value": "{color.primitive.space.obsidian}"
+      },
+      "foreground": {
+        "$value": "{color.primitive.space.on-surface}"
+      },
+      "card": {
+        "$value": "{color.primitive.space.surface}"
+      },
+      "card-foreground": {
+        "$value": "{color.primitive.space.on-surface}"
+      },
+      "popover": {
+        "$value": "{color.primitive.space.surface}"
+      },
+      "popover-foreground": {
+        "$value": "{color.primitive.space.on-surface}"
+      },
+      "muted": {
+        "$value": "{color.primitive.space.surface-high}"
+      },
+      "muted-foreground": {
+        "$value": "{color.primitive.space.sage}"
+      },
+      "border": {
+        "$value": "{color.primitive.space.edge}"
+      },
+      "input": {
+        "$value": "{color.primitive.space.edge}"
+      },
+      "ring": {
+        "$value": "{color.primitive.mint.500}"
+      },
+      "primary": {
+        "$value": "{color.primitive.mint.500}"
+      },
+      "primary-foreground": {
+        "$value": "{color.primitive.mint.950}"
+      },
+      "secondary": {
+        "$value": "{color.primitive.space.surface-high}"
+      },
+      "secondary-foreground": {
+        "$value": "{color.primitive.space.on-surface}"
+      },
+      "accent": {
+        "$value": "{color.primitive.space.surface-high}"
+      },
+      "accent-foreground": {
+        "$value": "{color.primitive.space.on-surface}"
+      },
+      "destructive": {
+        "$value": "{color.primitive.red.900}"
+      },
+      "destructive-foreground": {
+        "$value": "{color.primitive.slate.50}"
+      },
+      "success": {
+        "$value": "{color.primitive.mint.500}"
+      },
+      "success-foreground": {
+        "$value": "{color.primitive.mint.950}"
+      },
+      "success-subtle": {
+        "$value": "#113224"
+      },
+      "warning": {
+        "$value": "{color.primitive.amber.400}"
+      },
+      "warning-foreground": {
+        "$value": "{color.primitive.slate.900}"
+      },
+      "warning-subtle": {
+        "$value": "#31230c"
+      },
+      "info": {
+        "$value": "{color.primitive.sky.500}"
+      },
+      "info-foreground": {
+        "$value": "{color.primitive.white}"
+      },
+      "info-subtle": {
+        "$value": "#0c2531"
+      },
+      "danger": {
+        "$value": "{color.semantic.destructive}"
+      },
+      "danger-foreground": {
+        "$value": "{color.semantic.destructive-foreground}"
+      },
+      "danger-subtle": {
+        "$value": "#390e15"
+      },
+      "income": {
+        "$value": "{color.primitive.mint.500}"
+      },
+      "income-foreground": {
+        "$value": "{color.primitive.mint.950}"
+      },
+      "income-subtle": {
+        "$value": "#113224"
+      },
+      "expense": {
+        "$value": "{color.primitive.rose.300}"
+      },
+      "expense-foreground": {
+        "$value": "{color.primitive.rose.900}"
+      },
+      "expense-subtle": {
+        "$value": "#3b161d"
+      },
+      "savings": {
+        "$value": "{color.primitive.sky.500}"
+      },
+      "savings-foreground": {
+        "$value": "{color.primitive.white}"
+      },
+      "savings-subtle": {
+        "$value": "#0c2531"
+      },
+      "amount-neutral": {
+        "$value": "{color.semantic.muted-foreground}"
+      },
+      "budget-pending": {
+        "$value": "{color.semantic.muted-foreground}"
+      },
+      "budget-ok": {
+        "$value": "{color.semantic.success}"
+      },
+      "budget-warning": {
+        "$value": "{color.semantic.warning}"
+      },
+      "budget-exceeded": {
+        "$value": "{color.semantic.danger}"
+      },
+      "xp": {
+        "$value": "{color.primitive.amber.400}"
+      },
+      "xp-foreground": {
+        "$value": "{color.primitive.slate.900}"
+      },
+      "xp-subtle": {
+        "$value": "#31230c"
+      },
+      "xp-gradient-from": {
+        "$value": "{color.primitive.mint.400}"
+      },
+      "xp-gradient-to": {
+        "$value": "{color.primitive.mint.600}"
+      },
+      "level": {
+        "$value": "{color.primitive.violet.500}"
+      },
+      "level-foreground": {
+        "$value": "{color.primitive.white}"
+      },
+      "level-subtle": {
+        "$value": "#221a3d"
+      },
+      "streak": {
+        "$value": "{color.primitive.amber.500}"
+      },
+      "streak-foreground": {
+        "$value": "{color.primitive.white}"
+      },
+      "streak-subtle": {
+        "$value": "#31230c"
+      },
+      "coin": {
+        "$value": "{color.primitive.yellow.400}"
+      },
+      "coin-foreground": {
+        "$value": "{color.primitive.slate.900}"
+      },
+      "coin-subtle": {
+        "$value": "#2e2a0c"
+      },
+      "rarity-common": {
+        "$value": "{color.primitive.zinc.400}"
+      },
+      "rarity-rare": {
+        "$value": "{color.primitive.sky.500}"
+      },
+      "rarity-epic": {
+        "$value": "{color.primitive.violet.400}"
+      },
+      "rarity-legendary": {
+        "$value": "{color.primitive.amber.400}"
+      },
+      "chart-1": {
+        "$value": "#2662d9"
+      },
+      "chart-2": {
+        "$value": "#2eb88a"
+      },
+      "chart-3": {
+        "$value": "#e88c30"
+      },
+      "chart-4": {
+        "$value": "#af57db"
+      },
+      "chart-5": {
+        "$value": "#e23670"
+      },
+      "chart-income": {
+        "$value": "{color.semantic.income}"
+      },
+      "chart-expense": {
+        "$value": "{color.semantic.expense}"
+      },
+      "chart-savings": {
+        "$value": "{color.semantic.savings}"
+      }
+    }
+  }
+}

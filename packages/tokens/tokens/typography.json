@@ -1,0 +1,173 @@
+{
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "sans": {
+        "$value": ["Hanken Grotesk", "ui-sans-serif", "system-ui", "sans-serif"],
+        "$description": "UI text."
+      },
+      "mono": {
+        "$value": ["JetBrains Mono", "ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
+        "$description": "Money and numbers (tabular figures)."
+      }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "medium": { "$value": 500 },
+      "semibold": { "$value": 600 },
+      "bold": { "$value": 700 }
+    },
+    "face": {
+      "$description": "React Native font family names: one per weight (PostScript name on iOS, file name on Android). Never combine with fontWeight on Android.",
+      "$type": "fontFamily",
+      "sans-regular": { "$value": "HankenGrotesk-Regular" },
+      "sans-medium": { "$value": "HankenGrotesk-Medium" },
+      "sans-semibold": { "$value": "HankenGrotesk-SemiBold" },
+      "sans-bold": { "$value": "HankenGrotesk-Bold" },
+      "mono-medium": { "$value": "JetBrainsMono-Medium" },
+      "mono-bold": { "$value": "JetBrainsMono-Bold" }
+    },
+    "size": {
+      "$type": "dimension",
+      "xs": { "$value": { "value": 12, "unit": "px" } },
+      "sm": { "$value": { "value": 14, "unit": "px" } },
+      "base": { "$value": { "value": 16, "unit": "px" } },
+      "lg": { "$value": { "value": 18, "unit": "px" } },
+      "xl": { "$value": { "value": 20, "unit": "px" } },
+      "2xl": { "$value": { "value": 24, "unit": "px" } },
+      "3xl": { "$value": { "value": 30, "unit": "px" } },
+      "4xl": { "$value": { "value": 36, "unit": "px" } }
+    }
+  },
+  "text": {
+    "$type": "typography",
+    "$description": "Named text styles. Web uses the Tailwind preset (display-*, money-*); native uses these directly.",
+    "display-lg": {
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontWeight": 700,
+        "fontSize": { "value": 48, "unit": "px" },
+        "lineHeight": 1.1,
+        "letterSpacing": { "value": -0.02, "unit": "em" }
+      }
+    },
+    "display-md": {
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontWeight": 700,
+        "fontSize": { "value": 36, "unit": "px" },
+        "lineHeight": 1.15,
+        "letterSpacing": { "value": -0.02, "unit": "em" }
+      }
+    },
+    "display-sm": {
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontWeight": 700,
+        "fontSize": { "value": 30, "unit": "px" },
+        "lineHeight": 1.2,
+        "letterSpacing": { "value": -0.01, "unit": "em" }
+      }
+    },
+    "display": {
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontWeight": 700,
+        "fontSize": { "value": 32, "unit": "px" },
+        "lineHeight": 1.1875,
+        "letterSpacing": { "value": 0, "unit": "em" }
+      }
+    },
+    "title": {
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontWeight": 700,
+        "fontSize": { "value": 24, "unit": "px" },
+        "lineHeight": 1.25,
+        "letterSpacing": { "value": 0, "unit": "em" }
+      }
+    },
+    "heading": {
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontWeight": 600,
+        "fontSize": { "value": 18, "unit": "px" },
+        "lineHeight": 1.3333,
+        "letterSpacing": { "value": 0, "unit": "em" }
+      }
+    },
+    "body": {
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontWeight": 400,
+        "fontSize": { "value": 15, "unit": "px" },
+        "lineHeight": 1.4,
+        "letterSpacing": { "value": 0, "unit": "em" }
+      }
+    },
+    "body-strong": {
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontWeight": 600,
+        "fontSize": { "value": 15, "unit": "px" },
+        "lineHeight": 1.4,
+        "letterSpacing": { "value": 0, "unit": "em" }
+      }
+    },
+    "label": {
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontWeight": 500,
+        "fontSize": { "value": 13, "unit": "px" },
+        "lineHeight": 1.3846,
+        "letterSpacing": { "value": 0, "unit": "em" }
+      }
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontWeight": 400,
+        "fontSize": { "value": 12, "unit": "px" },
+        "lineHeight": 1.3333,
+        "letterSpacing": { "value": 0, "unit": "em" }
+      }
+    },
+    "money-lg": {
+      "$value": {
+        "fontFamily": "{font.family.mono}",
+        "fontWeight": 700,
+        "fontSize": { "value": 32, "unit": "px" },
+        "lineHeight": 1.1,
+        "letterSpacing": { "value": -0.01, "unit": "em" }
+      }
+    },
+    "money-md": {
+      "$value": {
+        "fontFamily": "{font.family.mono}",
+        "fontWeight": 500,
+        "fontSize": { "value": 24, "unit": "px" },
+        "lineHeight": 1.2,
+        "letterSpacing": { "value": 0, "unit": "em" }
+      }
+    },
+    "money-sm": {
+      "$value": {
+        "fontFamily": "{font.family.mono}",
+        "fontWeight": 500,
+        "fontSize": { "value": 18, "unit": "px" },
+        "lineHeight": 1.25,
+        "letterSpacing": { "value": 0, "unit": "em" }
+      }
+    },
+    "money": {
+      "$value": {
+        "fontFamily": "{font.family.mono}",
+        "fontWeight": 500,
+        "fontSize": { "value": 15, "unit": "px" },
+        "lineHeight": 1.3333,
+        "letterSpacing": { "value": 0, "unit": "em" }
+      }
+    }
+  }
+}

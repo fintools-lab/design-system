@@ -1,0 +1,49 @@
+{
+  "name": "@fintools/tokens",
+  "version": "0.1.0",
+  "description": "fintools design tokens (DTCG) built with Style Dictionary into CSS variables, a TS/JS module and React Native theme objects.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "react-native": "./dist/native.cjs",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./native": {
+      "types": "./dist/native.d.ts",
+      "import": "./dist/native.js",
+      "require": "./dist/native.cjs"
+    },
+    "./css": "./dist/css/tokens.css",
+    "./tokens.css": "./dist/css/tokens.css",
+    "./json": "./dist/json/tokens.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "tokens"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fintools-lab/design-system.git",
+    "directory": "packages/tokens"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs && tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "style-dictionary": "^5.8.0",
+    "vitest": "^5.1.2"
+  }
+}
