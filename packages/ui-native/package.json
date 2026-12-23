@@ -1,6 +1,6 @@
 {
   "name": "@fintools-lab/ui-native",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "React Native components for the fintools design system.",
   "license": "MIT",
   "type": "module",
