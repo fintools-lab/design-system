@@ -1,4 +1,9 @@
-import { plural, streakLabel, type Size, type StreakFlameContract } from '@fintools/ui-contracts';
+import {
+  plural,
+  streakLabel,
+  type Size,
+  type StreakFlameContract,
+} from '@fintools-lab/ui-contracts';
 import { forwardRef, type HTMLAttributes } from 'react';
 import { cn } from '../lib/cn';
 import { FlameIcon } from './icons';

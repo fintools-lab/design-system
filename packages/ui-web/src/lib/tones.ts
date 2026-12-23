@@ -1,4 +1,4 @@
-import type { Tone } from '@fintools/ui-contracts';
+import type { Tone } from '@fintools-lab/ui-contracts';
 
 // Full class names (no string building) so Tailwind's content scanner finds them.
 export const toneBg: Record<Tone, string> = {

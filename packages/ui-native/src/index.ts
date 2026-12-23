@@ -7,4 +7,4 @@ export { ProgressBar, type ProgressBarProps } from './components/ProgressBar';
 export { StreakFlame, type StreakFlameProps } from './components/StreakFlame';
 export { XpBar, type XpBarProps } from './components/XpBar';
 export { ThemeProvider, useTheme, type ThemeProviderProps } from './theme/ThemeProvider';
-export type * from '@fintools/ui-contracts';
+export type * from '@fintools-lab/ui-contracts';

@@ -1,5 +1,5 @@
 {
-  "name": "@fintools/design-system",
+  "name": "@fintools-lab/design-system",
   "private": true,
   "description": "fintools-lab design system: tokens, Tailwind preset and web/native components.",
   "license": "MIT",
@@ -14,10 +14,11 @@
     "test": "pnpm -r run test",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "storybook": "pnpm --filter @fintools/ui-web run storybook",
-    "build-storybook": "pnpm --filter @fintools/ui-web run build-storybook",
+    "storybook": "pnpm --filter @fintools-lab/ui-web run storybook",
+    "build-storybook": "pnpm --filter @fintools-lab/ui-web run build-storybook",
     "changeset": "changeset",
-    "version-packages": "changeset version"
+    "version-packages": "changeset version",
+    "release": "pnpm build && changeset publish"
   },
   "devDependencies": {
     "@changesets/cli": "^3.2.0",

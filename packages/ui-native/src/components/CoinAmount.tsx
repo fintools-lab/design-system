@@ -3,7 +3,7 @@ import {
   formatNumber,
   type CoinAmountContract,
   type Size,
-} from '@fintools/ui-contracts';
+} from '@fintools-lab/ui-contracts';
 import { StyleSheet, Text, View, type ViewProps } from 'react-native';
 import { useTheme } from '../theme/ThemeProvider';
 import { CoinIcon } from './icons';

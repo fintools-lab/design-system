@@ -1,4 +1,4 @@
-import { toPercent, type ProgressBarContract, type Size } from '@fintools/ui-contracts';
+import { toPercent, type ProgressBarContract, type Size } from '@fintools-lab/ui-contracts';
 import { useId } from 'react';
 import { StyleSheet, View, type ViewProps } from 'react-native';
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';

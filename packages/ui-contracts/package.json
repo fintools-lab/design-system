@@ -1,7 +1,7 @@
 {
-  "name": "@fintools/ui-contracts",
-  "version": "0.1.0",
-  "description": "Platform-agnostic prop contracts and pure helpers shared by @fintools/ui-web and @fintools/ui-native.",
+  "name": "@fintools-lab/ui-contracts",
+  "version": "0.0.0",
+  "description": "Platform-agnostic prop contracts and pure helpers shared by @fintools-lab/ui-web and @fintools-lab/ui-native.",
   "license": "MIT",
   "type": "module",
   "sideEffects": false,
@@ -40,5 +40,8 @@
   "devDependencies": {
     "@types/react": "^19.3.4",
     "vitest": "^5.1.2"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

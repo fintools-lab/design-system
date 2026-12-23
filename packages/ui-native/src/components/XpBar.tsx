@@ -1,4 +1,4 @@
-import { xpLabel, type XpBarContract } from '@fintools/ui-contracts';
+import { xpLabel, type XpBarContract } from '@fintools-lab/ui-contracts';
 import { StyleSheet, Text, View, type ViewProps } from 'react-native';
 import { useTheme } from '../theme/ThemeProvider';
 import { ProgressBar } from './ProgressBar';

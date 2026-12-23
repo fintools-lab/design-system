@@ -1,6 +1,6 @@
 {
-  "name": "@fintools/tokens",
-  "version": "0.1.0",
+  "name": "@fintools-lab/tokens",
+  "version": "0.0.0",
   "description": "fintools design tokens (DTCG) built with Style Dictionary into CSS variables, a TS/JS module and React Native theme objects.",
   "license": "MIT",
   "type": "module",
@@ -45,5 +45,8 @@
     "@types/node": "^26.6.12",
     "style-dictionary": "^5.8.0",
     "vitest": "^5.1.2"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

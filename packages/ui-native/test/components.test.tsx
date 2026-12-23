@@ -1,4 +1,4 @@
-import { colors } from '@fintools/tokens/native';
+import { colors } from '@fintools-lab/tokens/native';
 import { fireEvent, render, screen } from '@testing-library/react-native';
 import {
   AchievementCard,

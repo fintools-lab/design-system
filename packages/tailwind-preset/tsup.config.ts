@@ -6,5 +6,5 @@ export default defineConfig({
   dts: true,
   clean: true,
   target: 'es2019',
-  external: ['@fintools/tokens', 'tailwindcss'],
+  external: ['@fintools-lab/tokens', 'tailwindcss'],
 });

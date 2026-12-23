@@ -4,7 +4,7 @@ import {
   toDate,
   type AchievementCardContract,
   type Rarity,
-} from '@fintools/ui-contracts';
+} from '@fintools-lab/ui-contracts';
 import { forwardRef, useId, type HTMLAttributes } from 'react';
 import { cn } from '../lib/cn';
 import { Card } from './Card';

@@ -1,4 +1,4 @@
-import { buildTheme, type Theme } from '@fintools/tokens/native';
+import { buildTheme, type Theme } from '@fintools-lab/tokens/native';
 import { createContext, useContext, useMemo, type ReactNode } from 'react';
 import { useColorScheme } from 'react-native';
 
@@ -12,7 +12,7 @@ export interface ThemeProviderProps {
   theme?: Theme;
 }
 
-/** Provides the fintools theme to every @fintools/ui-native component. */
+/** Provides the fintools theme to every @fintools-lab/ui-native component. */
 export const ThemeProvider = ({ children, dark, theme }: ThemeProviderProps) => {
   const system = useColorScheme();
   const isDark = dark ?? system === 'dark';

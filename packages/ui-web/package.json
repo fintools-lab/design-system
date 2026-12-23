@@ -1,6 +1,6 @@
 {
-  "name": "@fintools/ui-web",
-  "version": "0.1.0",
+  "name": "@fintools-lab/ui-web",
+  "version": "0.0.0",
   "description": "React + Tailwind components for the fintools design system (web).",
   "license": "MIT",
   "type": "module",
@@ -32,19 +32,19 @@
     "build-storybook": "storybook build"
   },
   "peerDependencies": {
-    "@fintools/tailwind-preset": "workspace:^",
-    "@fintools/tokens": "workspace:^",
+    "@fintools-lab/tailwind-preset": "workspace:^",
+    "@fintools-lab/tokens": "workspace:^",
     "react": "^18.2.0 || ^19.0.0",
     "react-dom": "^18.2.0 || ^19.0.0"
   },
   "dependencies": {
-    "@fintools/ui-contracts": "workspace:^",
+    "@fintools-lab/ui-contracts": "workspace:^",
     "clsx": "^2.1.1",
     "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
-    "@fintools/tailwind-preset": "workspace:^",
-    "@fintools/tokens": "workspace:^",
+    "@fintools-lab/tailwind-preset": "workspace:^",
+    "@fintools-lab/tokens": "workspace:^",
     "@fontsource/hanken-grotesk": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5.3.1",
     "@storybook/addon-a11y": "^11.0.6",
@@ -66,5 +66,8 @@
     "tailwindcss": "^3.4.19",
     "vite": "^8.4.4",
     "vitest": "^5.1.2"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }
