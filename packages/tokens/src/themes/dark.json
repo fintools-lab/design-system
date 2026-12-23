@@ -1,0 +1,96 @@
+{
+  "$description": "Deep-space dark theme (emitted on .dark). Only overrides — anything not listed falls back to themes/light.json. Tonal layering replaces drop shadows: background < card/popover < accent.",
+  "background": { "$type": "color", "$value": "hsl(222 55% 10%)", "$description": "#0b1326 — obsidian canvas" },
+  "foreground": { "$type": "color", "$value": "hsl(228 90% 93%)", "$description": "#dbe2fd — on-surface text" },
+  "muted": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(223 29% 19%)", "$description": "#222a3e — row hover / muted bg" },
+    "foreground": { "$value": "hsl(150 10% 72%)", "$description": "#bbcac0 — greenish secondary text" }
+  },
+  "accent": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(223 29% 19%)", "$description": "#222a3e — hovered surface" },
+    "foreground": { "$value": "hsl(228 90% 93%)" }
+  },
+  "popover": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(222 47% 11%)", "$description": "#0F172A — elevated surface" },
+    "foreground": { "$value": "hsl(228 90% 93%)" }
+  },
+  "border": { "$type": "color", "$value": "hsl(217 33% 17%)", "$description": "#1E293B — 1px card edge" },
+  "input": { "$type": "color", "$value": "hsl(217 33% 17%)" },
+  "card": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(222 47% 11%)", "$description": "#0F172A — tonal layer above canvas" },
+    "foreground": { "$value": "hsl(228 90% 93%)" }
+  },
+  "primary": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.mint.500}", "$description": "#4edea3 — neon mint" },
+    "foreground": { "$value": "{p.mint.950}", "$description": "#003824 — dark green on mint" }
+  },
+  "secondary": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(223 29% 19%)" },
+    "foreground": { "$value": "hsl(228 90% 93%)" }
+  },
+  "destructive": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(0 63% 31%)" },
+    "foreground": { "$value": "hsl(210 40% 98%)" }
+  },
+  "ring": { "$type": "color", "$value": "{p.mint.500}", "$description": "brand focus ring / hover border" },
+
+  "success": {
+    "$type": "color",
+    "$description": "Mint = growth/positive. Foreground is dark green so bg-success pills keep contrast.",
+    "DEFAULT": { "$value": "{p.mint.500}" },
+    "foreground": { "$value": "{p.mint.950}" },
+    "subtle": { "$value": "hsl(155 50% 13%)" }
+  },
+  "warning": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.amber.400}" },
+    "subtle": { "$value": "hsl(38 60% 12%)" }
+  },
+  "info": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.sky.500}" },
+    "subtle": { "$value": "hsl(200 60% 12%)" }
+  },
+  "danger": {
+    "$type": "color",
+    "subtle": { "$value": "hsl(350 60% 14%)" }
+  },
+
+  "income": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.mint.500}", "$description": "#4edea3 neon mint" },
+    "foreground": { "$value": "{p.mint.950}", "$description": "#003824 on mint pills" },
+    "subtle": { "$value": "hsl(155 50% 13%)" }
+  },
+  "expense": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(356 100% 85%)", "$description": "#ffb2b7 soft rose" },
+    "foreground": { "$value": "hsl(355 43% 23%)", "$description": "#522126 on rose pills" },
+    "subtle": { "$value": "hsl(350 45% 16%)" }
+  },
+  "savings": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.sky.500}" },
+    "subtle": { "$value": "hsl(200 60% 12%)" }
+  },
+
+  "xp": { "$type": "color", "DEFAULT": { "$value": "{p.amber.400}" } },
+  "level": { "$type": "color", "DEFAULT": { "$value": "{p.violet.500}" } },
+  "streak": { "$type": "color", "DEFAULT": { "$value": "{p.amber.500}" } },
+
+  "chart": {
+    "$type": "color",
+    "1": { "$value": "hsl(220 70% 50%)" },
+    "2": { "$value": "hsl(160 60% 45%)" },
+    "3": { "$value": "hsl(30 80% 55%)" },
+    "4": { "$value": "hsl(280 65% 60%)" },
+    "5": { "$value": "hsl(340 75% 55%)" }
+  }
+}

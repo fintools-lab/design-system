@@ -1,0 +1,119 @@
+{
+  "$description": "Semantic tokens, light theme (default, emitted on :root). Components use ONLY these. A key named DEFAULT maps to the bare name: income.DEFAULT -> --income / bg-income.",
+  "background": { "$type": "color", "$value": "hsl(0 0% 100%)" },
+  "foreground": { "$type": "color", "$value": "hsl(222.2 47.4% 11.2%)" },
+  "muted": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(210 40% 96.1%)" },
+    "foreground": { "$value": "hsl(215.4 16.3% 46.9%)" }
+  },
+  "popover": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(0 0% 100%)" },
+    "foreground": { "$value": "hsl(222.2 47.4% 11.2%)" }
+  },
+  "border": { "$type": "color", "$value": "hsl(214.3 31.8% 91.4%)" },
+  "input": { "$type": "color", "$value": "hsl(214.3 31.8% 91.4%)" },
+  "card": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(0 0% 100%)" },
+    "foreground": { "$value": "hsl(222.2 47.4% 11.2%)" }
+  },
+  "primary": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(222.2 47.4% 11.2%)" },
+    "foreground": { "$value": "hsl(210 40% 98%)" }
+  },
+  "secondary": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(210 40% 96.1%)" },
+    "foreground": { "$value": "hsl(222.2 47.4% 11.2%)" }
+  },
+  "accent": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(210 40% 96.1%)" },
+    "foreground": { "$value": "hsl(222.2 47.4% 11.2%)" }
+  },
+  "destructive": {
+    "$type": "color",
+    "DEFAULT": { "$value": "hsl(0 100% 50%)" },
+    "foreground": { "$value": "hsl(210 40% 98%)" }
+  },
+  "ring": { "$type": "color", "$value": "hsl(215 20.2% 65.1%)" },
+
+  "success": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.emerald.600}" },
+    "foreground": { "$value": "hsl(0 0% 100%)" },
+    "subtle": { "$value": "{p.emerald.50}" }
+  },
+  "warning": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.amber.500}" },
+    "foreground": { "$value": "hsl(222.2 47.4% 11.2%)" },
+    "subtle": { "$value": "{p.amber.50}" }
+  },
+  "info": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.sky.500}" },
+    "foreground": { "$value": "hsl(0 0% 100%)" },
+    "subtle": { "$value": "{p.sky.50}" }
+  },
+  "danger": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{destructive.DEFAULT}" },
+    "foreground": { "$value": "{destructive.foreground}" },
+    "subtle": { "$value": "{p.rose.50}" }
+  },
+
+  "income": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.emerald.600}" },
+    "foreground": { "$value": "hsl(0 0% 100%)" },
+    "subtle": { "$value": "{p.emerald.50}" }
+  },
+  "expense": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.rose.600}" },
+    "foreground": { "$value": "hsl(0 0% 100%)" },
+    "subtle": { "$value": "{p.rose.50}" }
+  },
+  "savings": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.sky.600}" },
+    "foreground": { "$value": "hsl(0 0% 100%)" },
+    "subtle": { "$value": "{p.sky.50}" }
+  },
+  "amount": {
+    "$type": "color",
+    "neutral": { "$value": "{muted.foreground}" }
+  },
+
+  "xp": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.amber.500}" },
+    "foreground": { "$value": "hsl(222.2 47.4% 11.2%)" }
+  },
+  "level": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.violet.600}" },
+    "foreground": { "$value": "hsl(0 0% 100%)" }
+  },
+  "streak": {
+    "$type": "color",
+    "DEFAULT": { "$value": "{p.amber.600}" },
+    "foreground": { "$value": "hsl(0 0% 100%)" }
+  },
+
+  "chart": {
+    "$type": "color",
+    "1": { "$value": "hsl(12 76% 61%)" },
+    "2": { "$value": "hsl(173 58% 39%)" },
+    "3": { "$value": "hsl(197 37% 24%)" },
+    "4": { "$value": "hsl(43 74% 66%)" },
+    "5": { "$value": "hsl(27 87% 67%)" },
+    "income": { "$value": "{income.DEFAULT}" },
+    "expense": { "$value": "{expense.DEFAULT}" },
+    "savings": { "$value": "{savings.DEFAULT}" }
+  }
+}

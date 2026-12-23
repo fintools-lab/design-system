@@ -1,0 +1,19 @@
+{
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "$description": "Brand typography. Apps must load the fonts themselves (Google Fonts / expo-font).",
+      "sans": { "$value": ["Hanken Grotesk", "ui-sans-serif", "system-ui", "sans-serif"] },
+      "mono": { "$value": ["JetBrains Mono", "ui-monospace", "SFMono-Regular", "Menlo", "monospace"], "$description": "numeric/technical data — used by <Money>" }
+    }
+  },
+  "text": {
+    "$type": "typography",
+    "display-lg": { "$value": { "fontSize": "3rem", "lineHeight": "1.1", "letterSpacing": "-0.02em" } },
+    "display-md": { "$value": { "fontSize": "2.25rem", "lineHeight": "1.15", "letterSpacing": "-0.02em" } },
+    "display-sm": { "$value": { "fontSize": "1.875rem", "lineHeight": "1.2", "letterSpacing": "-0.01em" } },
+    "money-lg": { "$value": { "fontSize": "2rem", "lineHeight": "1.1", "letterSpacing": "-0.01em" } },
+    "money-md": { "$value": { "fontSize": "1.5rem", "lineHeight": "1.2" } },
+    "money-sm": { "$value": { "fontSize": "1.125rem", "lineHeight": "1.25" } }
+  }
+}

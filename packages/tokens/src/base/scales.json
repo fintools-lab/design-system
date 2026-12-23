@@ -1,0 +1,48 @@
+{
+  "radius": { "$type": "dimension", "$value": "0.5rem" },
+
+  "space": {
+    "$type": "dimension",
+    "$description": "Bento layout tokens. Tailwind: w-sidebar, gap-gutter, p-card, …",
+    "sidebar": { "$value": "260px", "$description": "expanded nav rail" },
+    "sidebar-collapsed": { "$value": "80px", "$description": "collapsed nav rail" },
+    "gutter": { "$value": "1.5rem", "$description": "standard gap between bento cards" },
+    "card": { "$value": "1.5rem", "$description": "card interior padding" },
+    "stack": { "$value": "1.5rem", "$description": "vertical rhythm between stacked blocks" },
+    "inline": { "$value": "1rem", "$description": "horizontal rhythm between inline items" },
+    "container-pad": { "$value": "2rem", "$description": "page container side padding" }
+  },
+
+  "dur": {
+    "$type": "duration",
+    "instant": { "$value": "75ms" },
+    "fast": { "$value": "150ms" },
+    "base": { "$value": "200ms" },
+    "slow": { "$value": "300ms" }
+  },
+  "ease": {
+    "$type": "cubicBezier",
+    "standard": { "$value": [0.2, 0, 0, 1] },
+    "emphasized": { "$value": [0.3, 0, 0, 1] }
+  },
+
+  "shadow": {
+    "$type": "shadow",
+    "$description": "Tinted by the current theme's foreground, so they adapt to dark mode automatically.",
+    "xs": { "$value": "0 1px 2px 0 hsl(var(--foreground) / 0.04)" },
+    "sm": { "$value": "0 1px 3px 0 hsl(var(--foreground) / 0.06), 0 1px 2px -1px hsl(var(--foreground) / 0.06)" },
+    "md": { "$value": "0 4px 6px -1px hsl(var(--foreground) / 0.08), 0 2px 4px -2px hsl(var(--foreground) / 0.06)" },
+    "lg": { "$value": "0 10px 15px -3px hsl(var(--foreground) / 0.10), 0 4px 6px -4px hsl(var(--foreground) / 0.08)" }
+  },
+
+  "z": {
+    "$type": "number",
+    "base": { "$value": 0 },
+    "dropdown": { "$value": 1000 },
+    "sticky": { "$value": 1100 },
+    "overlay": { "$value": 1200 },
+    "modal": { "$value": 1300 },
+    "toast": { "$value": 1400 },
+    "tooltip": { "$value": 1500 }
+  }
+}

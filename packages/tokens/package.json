@@ -1,0 +1,29 @@
+{
+  "name": "@fintools-lab/tokens",
+  "version": "0.0.0",
+  "description": "fintools-lab design tokens (DTCG source, built with Style Dictionary).",
+  "type": "module",
+  "license": "MIT",
+  "files": ["dist", "src"],
+  "exports": {
+    ".": {
+      "types": "./dist/js/index.d.ts",
+      "import": "./dist/js/index.js",
+      "require": "./dist/js/index.cjs"
+    },
+    "./css/variables.css": "./dist/css/variables.css",
+    "./json/*": "./dist/json/*",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": ["*.css"],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test \"test/**/*.test.*\""
+  },
+  "devDependencies": {
+    "style-dictionary": "^5.0.0"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}

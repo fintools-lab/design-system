@@ -1,0 +1,37 @@
+{
+  "name": "@fintools-lab/tailwind-preset",
+  "version": "0.0.0",
+  "description": "Tailwind CSS v3 preset for fintools-lab apps, generated from @fintools-lab/tokens.",
+  "license": "MIT",
+  "main": "./index.cjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.cjs",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "build": "echo 'nothing to build'",
+    "test": "node --test \"test/**/*.test.*\""
+  },
+  "dependencies": {
+    "@fintools-lab/tokens": "workspace:^",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^3.4.0"
+  },
+  "devDependencies": {
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}

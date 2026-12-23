@@ -1,0 +1,49 @@
+{
+  "$description": "Primitive palette. Never used directly by components — only referenced by semantic tokens in themes/*.json.",
+  "p": {
+    "$type": "color",
+    "zinc": {
+      "50": { "$value": "hsl(0 0% 98%)" },
+      "100": { "$value": "hsl(240 5% 96%)" },
+      "200": { "$value": "hsl(240 6% 90%)" },
+      "500": { "$value": "hsl(240 4% 46%)" },
+      "700": { "$value": "hsl(240 5% 26%)" },
+      "900": { "$value": "hsl(240 6% 10%)" },
+      "950": { "$value": "hsl(224 71% 4%)" }
+    },
+    "emerald": {
+      "50": { "$value": "hsl(152 81% 96%)" },
+      "500": { "$value": "hsl(152 69% 41%)" },
+      "600": { "$value": "hsl(153 74% 32%)" },
+      "700": { "$value": "hsl(155 79% 24%)" }
+    },
+    "mint": {
+      "$description": "Neon mint — brand 'deep space' accent. Used by the dark theme.",
+      "400": { "$value": "hsl(154 90% 71%)", "$description": "#6ffbbe — bright mint (glows, gradient start)" },
+      "500": { "$value": "hsl(155 69% 59%)", "$description": "#4edea3 — neon mint (brand primary / income)" },
+      "600": { "$value": "hsl(160 84% 39%)", "$description": "#10b981 — emerald, XP-bar gradient end" },
+      "950": { "$value": "hsl(158 100% 11%)", "$description": "#003824 — on-mint (dark green text on mint)" }
+    },
+    "rose": {
+      "50": { "$value": "hsl(356 100% 97%)" },
+      "500": { "$value": "hsl(350 89% 60%)" },
+      "600": { "$value": "hsl(347 77% 50%)" },
+      "700": { "$value": "hsl(345 83% 41%)" }
+    },
+    "amber": {
+      "50": { "$value": "hsl(48 100% 96%)" },
+      "400": { "$value": "hsl(43 96% 56%)" },
+      "500": { "$value": "hsl(38 92% 50%)" },
+      "600": { "$value": "hsl(32 95% 44%)" }
+    },
+    "sky": {
+      "50": { "$value": "hsl(204 100% 97%)" },
+      "500": { "$value": "hsl(199 89% 48%)" },
+      "600": { "$value": "hsl(200 98% 39%)" }
+    },
+    "violet": {
+      "500": { "$value": "hsl(258 90% 66%)" },
+      "600": { "$value": "hsl(262 83% 58%)" }
+    }
+  }
+}
