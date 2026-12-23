@@ -17,12 +17,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # changeset status needs the merge base with main
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - name: Changeset present
+        # Every PR that changes a package needs `pnpm changeset`. The bot's own
+        # "version packages" PR consumes the changesets, so it's exempt.
+        if: github.event_name == 'pull_request' && !startsWith(github.head_ref, 'changeset-release/')
+        run: pnpm changeset status --since="origin/${{ github.base_ref }}"
       - name: Build
         run: pnpm build
       - name: Lint

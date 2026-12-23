@@ -1,4 +1,4 @@
-import type { CardContract } from '@fintools/ui-contracts';
+import type { CardContract } from '@fintools-lab/ui-contracts';
 import { forwardRef, type HTMLAttributes } from 'react';
 import { cn } from '../lib/cn';
 

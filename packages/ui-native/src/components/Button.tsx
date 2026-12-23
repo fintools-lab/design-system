@@ -1,5 +1,5 @@
-import type { ButtonContract, ButtonVariant, Size } from '@fintools/ui-contracts';
-import { touchTarget, type ThemeColors } from '@fintools/tokens/native';
+import type { ButtonContract, ButtonVariant, Size } from '@fintools-lab/ui-contracts';
+import { touchTarget, type ThemeColors } from '@fintools-lab/tokens/native';
 import {
   ActivityIndicator,
   Pressable,

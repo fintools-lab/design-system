@@ -11,7 +11,7 @@ import {
   space,
   textStyles,
   type SemanticColor,
-} from '@fintools/tokens';
+} from '@fintools-lab/tokens';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import type { ReactNode } from 'react';
 
@@ -62,8 +62,8 @@ export const Colors: Story = {
   render: () => (
     <div className="flex flex-col gap-8 p-6">
       <p className="max-w-2xl text-sm text-muted-foreground">
-        Semantic colors from <code>@fintools/tokens</code>. Swatches use the CSS variable, so they
-        follow the theme toolbar; the hex values are light · dark. Use them in Tailwind as{' '}
+        Semantic colors from <code>@fintools-lab/tokens</code>. Swatches use the CSS variable, so
+        they follow the theme toolbar; the hex values are light · dark. Use them in Tailwind as{' '}
         <code>bg-income</code>, <code>text-xp</code>, <code>bg-income/10</code>.
       </p>
       {GROUPS.map(([title, test]) => (

@@ -11,7 +11,7 @@ export default defineConfig({
     'react-native',
     'react-native-svg',
     'react/jsx-runtime',
-    '@fintools/tokens',
-    '@fintools/ui-contracts',
+    '@fintools-lab/tokens',
+    '@fintools-lab/ui-contracts',
   ],
 });

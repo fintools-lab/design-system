@@ -10,7 +10,7 @@ export default defineConfig({
     'react',
     'react-dom',
     'react/jsx-runtime',
-    '@fintools/ui-contracts',
-    '@fintools/tokens',
+    '@fintools-lab/ui-contracts',
+    '@fintools-lab/tokens',
   ],
 });

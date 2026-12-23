@@ -3,7 +3,7 @@
   "changelog": "@changesets/cli/changelog",
   "commit": false,
   "fixed": [],
-  "linked": [["@fintools/ui-web", "@fintools/ui-native", "@fintools/ui-contracts"]],
+  "linked": [["@fintools-lab/ui-web", "@fintools-lab/ui-native", "@fintools-lab/ui-contracts"]],
   "access": "restricted",
   "baseBranch": "main",
   "updateInternalDependencies": "patch",

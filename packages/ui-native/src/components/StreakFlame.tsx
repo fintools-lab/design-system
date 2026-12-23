@@ -1,4 +1,9 @@
-import { plural, streakLabel, type Size, type StreakFlameContract } from '@fintools/ui-contracts';
+import {
+  plural,
+  streakLabel,
+  type Size,
+  type StreakFlameContract,
+} from '@fintools-lab/ui-contracts';
 import { StyleSheet, Text, View, type ViewProps } from 'react-native';
 import { useTheme } from '../theme/ThemeProvider';
 import { FlameIcon } from './icons';

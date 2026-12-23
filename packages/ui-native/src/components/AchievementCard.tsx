@@ -4,8 +4,8 @@ import {
   toDate,
   type AchievementCardContract,
   type Rarity,
-} from '@fintools/ui-contracts';
-import type { ThemeColors } from '@fintools/tokens/native';
+} from '@fintools-lab/ui-contracts';
+import type { ThemeColors } from '@fintools-lab/tokens/native';
 import { StyleSheet, Text, View, type ViewProps } from 'react-native';
 import { useTheme } from '../theme/ThemeProvider';
 import { Card } from './Card';

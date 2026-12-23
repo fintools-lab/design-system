@@ -1,4 +1,4 @@
-import { toPercent, type ProgressBarContract, type Size } from '@fintools/ui-contracts';
+import { toPercent, type ProgressBarContract, type Size } from '@fintools-lab/ui-contracts';
 import { forwardRef, type HTMLAttributes } from 'react';
 import { cn } from '../lib/cn';
 import { toneBg } from '../lib/tones';

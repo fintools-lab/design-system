@@ -1,4 +1,4 @@
-import type { LevelBadgeContract, Size } from '@fintools/ui-contracts';
+import type { LevelBadgeContract, Size } from '@fintools-lab/ui-contracts';
 import { StyleSheet, Text, View, type ViewProps } from 'react-native';
 import { useTheme } from '../theme/ThemeProvider';
 import { FlameIcon, SparklesIcon } from './icons';

@@ -1,4 +1,4 @@
-import { xpLabel, type XpBarContract } from '@fintools/ui-contracts';
+import { xpLabel, type XpBarContract } from '@fintools-lab/ui-contracts';
 import { forwardRef, type HTMLAttributes } from 'react';
 import { cn } from '../lib/cn';
 import { ProgressBar } from './ProgressBar';

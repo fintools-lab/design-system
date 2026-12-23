@@ -1,4 +1,4 @@
-import type { CardContract } from '@fintools/ui-contracts';
+import type { CardContract } from '@fintools-lab/ui-contracts';
 import { View, type ViewProps } from 'react-native';
 import { useTheme } from '../theme/ThemeProvider';
 

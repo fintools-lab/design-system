@@ -1,4 +1,4 @@
-# @fintools/ui-web
+# @fintools-lab/ui-web
 
 React + Tailwind components for the fintools design system (web).
 

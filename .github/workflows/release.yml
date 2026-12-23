@@ -1,27 +1,25 @@
-# Manual only. Nothing is published unless someone runs this with dry-run off.
-# See README › Publishing before the first real release.
+# Automated releases with Changesets, published to GitHub Packages (@fintools-lab/*).
+#
+# On every push to main:
+#   - pending changesets → opens/updates a "chore: version packages" PR
+#   - that PR merged (no pending changesets) → publishes any unpublished versions
 name: Release
 
 on:
-  workflow_dispatch:
-    inputs:
-      registry:
-        description: Target registry
-        type: choice
-        options: [npm, github]
-        default: npm
-      dry-run:
-        description: Pack and validate without publishing
-        type: boolean
-        default: true
+  push:
+    branches: [main]
+
+concurrency:
+  group: release
+  cancel-in-progress: false
 
 permissions:
-  contents: read
-  packages: write
-  id-token: write
+  contents: write # push version tags
+  pull-requests: write # open the "version packages" PR
+  packages: write # publish to GitHub Packages
 
 jobs:
-  publish:
+  release:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -30,10 +28,16 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: pnpm
-          registry-url: ${{ inputs.registry == 'github' && 'https://npm.pkg.github.com' || 'https://registry.npmjs.org' }}
+          registry-url: https://npm.pkg.github.com
+          scope: '@fintools-lab'
       - run: pnpm install --frozen-lockfile
       - run: pnpm build && pnpm test
-      - name: Publish
-        run: pnpm -r publish --no-git-checks ${{ inputs.dry-run && '--dry-run' || '' }}
+      - uses: changesets/action@v2
+        with:
+          version: pnpm version-packages
+          publish: pnpm release
+          commit: 'chore: version packages'
+          title: 'chore: version packages'
         env:
-          NODE_AUTH_TOKEN: ${{ inputs.registry == 'github' && secrets.GITHUB_TOKEN || secrets.NPM_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

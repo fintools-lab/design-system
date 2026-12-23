@@ -1,4 +1,4 @@
-# @fintools/ui-native
+# @fintools-lab/ui-native
 
 React Native components for the fintools design system.
 

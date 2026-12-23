@@ -1,4 +1,9 @@
-import { fontFamily, semanticColorNames, textStyles, type SemanticColor } from '@fintools/tokens';
+import {
+  fontFamily,
+  semanticColorNames,
+  textStyles,
+  type SemanticColor,
+} from '@fintools-lab/tokens';
 import type { Config } from 'tailwindcss';
 
 /** `bg-income/10` → `hsl(var(--income) / 0.1)` */

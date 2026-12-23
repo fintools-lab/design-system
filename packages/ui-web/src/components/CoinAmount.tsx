@@ -3,7 +3,7 @@ import {
   formatNumber,
   type CoinAmountContract,
   type Size,
-} from '@fintools/ui-contracts';
+} from '@fintools-lab/ui-contracts';
 import { forwardRef, type HTMLAttributes } from 'react';
 import { cn } from '../lib/cn';
 import { CoinIcon } from './icons';
