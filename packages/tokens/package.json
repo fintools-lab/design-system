@@ -1,6 +1,6 @@
 {
   "name": "@fintools-lab/tokens",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "fintools design tokens (DTCG) built with Style Dictionary into CSS variables, a TS/JS module and React Native theme objects.",
   "license": "MIT",
   "type": "module",

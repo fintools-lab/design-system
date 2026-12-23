@@ -1,6 +1,6 @@
 {
   "name": "@fintools-lab/ui-web",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "React + Tailwind components for the fintools design system (web).",
   "license": "MIT",
   "type": "module",
